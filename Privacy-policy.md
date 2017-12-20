@@ -1,3 +1,5 @@
+We place great importance on your privacy. 
+
 Yuzu browser need permissions below.
 
  - **permission.INTERNET:** Needed to access the internet for browsing
